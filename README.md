@@ -1,11 +1,11 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+  <img height="150" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"  />
 </div>
 
 ###
 
 <div align="left">
-  <a href="https://www.instagram.com/thhenriquexz/" target="_blank">
+  <a href="https://www.instagram.com/thrsousa_/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="90" height="50" alt="instagram logo"  />
   </a>
   <a href="https://mail.google.com/mail/u/0/?hl=pt-BR#inbox?compose=lqrsljcHpnkVlHpTrljWmNgkjKwvxkdqjwnVSTPPHwMDCvwVHxLKpxBXJPZlPDwGZKnzcChPfvFtHqRjz" target="_blank">
