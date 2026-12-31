@@ -24,19 +24,19 @@
 
 ###
 
-<h1 align="center">Thiago Henrique | Backend Developer</h1>
+<h1 align="center">Thiago Henrique | Student of Computer Science  </h1>
 
 ###
 
-<h3 align="left">👩‍💻  Sobre Mim</h3>
+<h3 align="left"> About Me </h3>
 
 ###
 
-<p align="left">- 🔭 Atualmente estou focado em me tornar um Desenvolvedor Back-End.<br>- 📚 Estou estudando Node.js. Comecei minha jornada no desenvolvimento back-end com Python e agora estou aprofundando meus conhecimentos no ecossistema JavaScript com Node.js.<br>- ⚡ No meu tempo livre, gosto de ler, jogar videogame e jogar futebol.</p>
+<p align="left">- 🔭 Currently, I am focused on the field of Backend Developer and Cloud tolls.<br>- 📚 I am studying computer networks. I began my journey in back-end development using Python, and now I am deepening my knowledge of networking concepts to start my journey into the cloud..<br>- ⚡My favorite hobbies are playing soccer, listening to music, and playing video games..</p>
 
 ###
 
-<h3 align="left">🛠 Linguagens e Ferramentas</h3>
+<h3 align="left"> Linguages and Tools</h3>
 
 ###
 
@@ -62,7 +62,7 @@
 
 ###
 
-<h3 align="left">🔥   Minhas Stats :</h3>
+<h3 align="left">   My Stats :</h3>
 
 ###
 
